@@ -1,0 +1,14 @@
+{
+  "schema": "workshop-ig-collector.saved.v1",
+  "capture_scope": "visible_collection_links",
+  "collection": "example",
+  "captured_at": "2026-11-27T00:00:00Z",
+  "media_downloaded": false,
+  "items": [
+    {
+      "shortcode": "Example_01",
+      "type": "reel",
+      "url": "https://www.instagram.com/reel/Example_01/"
+    }
+  ]
+}
