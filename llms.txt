@@ -1,0 +1,11 @@
+# Workshop IG Collector
+
+> Local Chrome extension that exports links currently visible in a named Instagram Saved collection to Markdown or JSON.
+
+Install by extracting the repository ZIP and using Chrome's Load unpacked option on its extension folder. Open your own named Saved collection. Scroll it manually if needed, refresh the preview, then export JSON.
+
+Use the schema workshop-ig-collector.saved.v1. Each item has shortcode, type (post, reel, tv), and a canonical URL. Deduplicate by shortcode. Results are a visible link snapshot, not a complete archive. No media, captions, direct messages, remote API or AI provider integration. Review private links before sharing.
+
+- [Setup, privacy, tests and troubleshooting](README.md)
+- [Machine-readable schema](schema.json)
+- [Synthetic example export](examples/saved-collection.json)
