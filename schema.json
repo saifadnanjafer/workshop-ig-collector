@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Workshop IG Collector saved-link export",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "capture_scope",
+    "collection",
+    "captured_at",
+    "media_downloaded",
+    "items"
+  ],
+  "properties": {
+    "schema": {
+      "const": "workshop-ig-collector.saved.v1"
+    },
+    "capture_scope": {
+      "const": "visible_collection_links"
+    },
+    "collection": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]+(/[0-9]+)?$"
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "media_downloaded": {
+      "const": false
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "shortcode",
+          "type",
+          "url"
+        ],
+        "properties": {
+          "shortcode": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{5,32}$"
+          },
+          "type": {
+            "enum": [
+              "post",
+              "reel",
+              "tv"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://www[.]instagram[.]com/(p|reel|tv)/[A-Za-z0-9_-]{5,32}/$"
+          }
+        }
+      }
+    }
+  }
+}
