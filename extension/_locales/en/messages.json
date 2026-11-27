@@ -1,0 +1,43 @@
+{
+  "extName": {
+    "message": "Workshop IG Collector"
+  },
+  "extDescription": {
+    "message": "Export visible Instagram Saved collection links to local JSON or Markdown."
+  },
+  "open": {
+    "message": "Open Workshop Collector"
+  },
+  "title": {
+    "message": "Saved collection export"
+  },
+  "description": {
+    "message": "Scroll your collection to load more items, then refresh the preview. No media are downloaded."
+  },
+  "refresh": {
+    "message": "Refresh preview"
+  },
+  "empty": {
+    "message": "No post links found in the current collection view."
+  },
+  "collection": {
+    "message": "Collection"
+  },
+  "count": {
+    "message": "Visible items: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadJson": {
+    "message": "Download JSON"
+  },
+  "downloadMarkdown": {
+    "message": "Download Markdown"
+  },
+  "reloadCollection": {
+    "message": "Reload this tab after switching collections so the export cannot include links from the previous view."
+  }
+}
